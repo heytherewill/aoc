@@ -1,7 +1,7 @@
 package com.heytherewill
 
 object Main:
-  private val solutions = List(Day1)
+  private val solutions = List[Solution](Day1, Day2)
   private val lineInternalSpace = 39
   private val separationText = "-" * lineInternalSpace
 
